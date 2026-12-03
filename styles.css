@@ -90,11 +90,13 @@ a:hover { text-decoration-thickness: 2px; }
 
 .skip-link {
   position: fixed;
+  z-index: 1;
   top: .5rem;
   left: .5rem;
   transform: translateY(-150%);
   padding: .45rem .75rem;
-  background: var(--surface);
+  color: #fff;
+  background: var(--ink);
 }
 
 .skip-link:focus { transform: none; }
