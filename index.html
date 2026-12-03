@@ -3,10 +3,183 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=/cv.pdf">
-  <title>CV | Nguyen Trung Hieu</title>
+  <meta name="description" content="Nguyễn Trung Hiếu’s résumé. Experience in credit risk, portfolio analytics, and language model evaluation.">
+  <meta name="theme-color" content="#f4f7fa">
+  <title>Nguyễn Trung Hiếu | Data &amp; Risk Analytics</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <a href="/cv.pdf">Open CV (PDF)</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Hiếu Nguyễn, home">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span lang="vi">Hiếu Nguyễn</span>
+      </a>
+      <nav aria-label="Résumé sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button-outline header-pdf" href="/cv.pdf" download="Nguyen-Trung-Hieu-CV.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6m-6 4h6"/></svg>
+        Download CV
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">Data analytics &amp; credit risk</p>
+        <h1 id="name" lang="vi">Nguyễn<br class="hero-break"> Trung Hiếu</h1>
+        <p class="intro">I work on consumer lending and portfolio analytics at TPBank. My experience spans underwriting, risk models, and language model evaluation.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#experience">View experience</a>
+          <a class="button button-outline" href="mailto:trunghieu16122001@gmail.com">Email me</a>
+        </div>
+      </div>
+
+      <figure class="impact" aria-labelledby="impact-heading">
+        <figcaption id="impact-heading">Portfolio impact at TPBank</figcaption>
+        <p class="impact-number">50<span>%</span></p>
+        <p class="impact-description">shorter onboarding time for cash loans</p>
+        <div class="comparison" aria-hidden="true">
+          <div class="comparison-row">
+            <span>Before</span><span class="bar bar-before"></span>
+          </div>
+          <div class="comparison-row">
+            <span>After</span><span class="bar bar-after"></span>
+          </div>
+        </div>
+        <dl class="impact-metrics">
+          <div>
+            <dt>3 million</dt>
+            <dd>customers covered by underwriting policy</dd>
+          </div>
+          <div>
+            <dt>25%</dt>
+            <dd>higher revenue with no increase in risk</dd>
+          </div>
+        </dl>
+      </figure>
+    </section>
+
+    <section class="section shell" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <ol class="roles" aria-label="Work history">
+        <li class="role">
+          <div class="role-heading">
+            <h3>TPBank</h3>
+            <p>Data Analyst / Portfolio Manager</p>
+            <p class="role-date"><time datetime="2025-06">Jun 2025</time> <span aria-hidden="true">–</span><span class="sr-only"> to </span> Present</p>
+          </div>
+          <ul class="role-details">
+            <li>Automated cash-loan eligibility workflows and built Power BI reports. Cut onboarding time by 50% and reduced errors from mismatched data refresh schedules by 25%.</li>
+            <li>Managed underwriting policy for 3 million customers. Increased revenue by 25% with no increase in risk and reduced data acquisition costs by 10%.</li>
+            <li>Helped set pilot credit limits for three card products serving 300,000 customers.</li>
+          </ul>
+        </li>
+        <li class="role">
+          <div class="role-heading">
+            <h3>Prime Intellect</h3>
+            <p>AI Engineer (Contract)</p>
+            <p class="role-date"><time datetime="2025-08">Aug 2025</time> <span aria-hidden="true">–</span><span class="sr-only"> to </span> <time datetime="2026-03">Mar 2026</time></p>
+          </div>
+          <ul class="role-details">
+            <li>Built reinforcement-learning and evaluation environments for large language models.</li>
+            <li>Measured model uncertainty with conformal prediction, tested whether models could infer rules from examples, and evaluated adverse actions in agentic settings.</li>
+          </ul>
+        </li>
+        <li class="role">
+          <div class="role-heading">
+            <h3>VPBank</h3>
+            <p>Risk Modeller / Data Scientist</p>
+            <p class="role-date"><time datetime="2024-01">Jan 2024</time> <span aria-hidden="true">–</span><span class="sr-only"> to </span> <time datetime="2025-04">Apr 2025</time></p>
+          </div>
+          <ul class="role-details">
+            <li>Streamlined hyperparameter selection for selected tree-based models, reducing computation by 30–50% and manual work by 20–40%.</li>
+            <li>Improved variable selection and stability checks. Tested loss functions that directly optimize Somers’ D and its variance.</li>
+            <li>Built risk models for housing and consumer loans, developed a churn model, and used a language model to structure loan application addresses.</li>
+          </ul>
+        </li>
+        <li class="role">
+          <div class="role-heading">
+            <h3>Zendom Limited</h3>
+            <p>Product Analyst / Python Developer</p>
+            <p class="role-date"><time datetime="2023-02">Feb 2023</time> <span aria-hidden="true">–</span><span class="sr-only"> to </span> <time datetime="2023-09">Sep 2023</time></p>
+          </div>
+          <ul class="role-details">
+            <li>Automated product data collection, cutting extraction time and errors by 30% compared with the manual process.</li>
+            <li>Automated analysis of sales, competitor pricing, and delivery times. Built a workflow to generate Vietnamese listings from English and Spanish product descriptions.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Personal projects</h2>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <p class="project-date">Feb – Apr 2026</p>
+          <h3>Chinese flashcards for Anki</h3>
+          <p>Built a pipeline that turns high-frequency Chinese vocabulary into Anki decks. It generates natural examples using words learners already know or have recently studied.</p>
+          <p class="project-detail">The pipeline validates generated cards, supports optional text-to-speech, and can resume interrupted runs.</p>
+        </article>
+        <article class="project project-research">
+          <p class="project-date">Nov – Dec 2023</p>
+          <h3>Surnames and status in Vietnam</h3>
+          <p>Collected cardiology society membership data and built a parser to compare surnames with the national distribution.</p>
+          <p class="project-detail">Nguyễn, Trần, and Lê made up 44.5% of the cardiology sample and 51.3% of the national comparison group.</p>
+          <a class="text-link" href="https://x.com/wondering_camel/status/1726300715835134151">Read the analysis on X</a>
+        </article>
+      </div>
+      <article class="mentorship">
+        <div>
+          <h3>Risk modeling mentorship</h3>
+          <p>Mentored someone with no coding experience who earned a risk modeling internship and received a job offer within three months.</p>
+        </div>
+        <p class="role-date">Apr – Jul 2024</p>
+      </article>
+    </section>
+
+    <section class="section shell education-section" id="education" aria-labelledby="education-title">
+      <div class="section-heading">
+        <h2 id="education-title">Education</h2>
+      </div>
+      <div class="education">
+        <div>
+          <h3>Foreign Trade University</h3>
+          <p>International Business Economics</p>
+          <p class="education-meta">Sep 2019 – Jul 2023 <span aria-hidden="true">·</span> GPA 3.36</p>
+        </div>
+        <div>
+          <h3>Tools &amp; coursework</h3>
+          <p>Python, SQL, Power BI, R, Jupyter</p>
+          <p class="education-meta">Google Data Analytics, IBM Data Science, and Stanford Online’s supervised machine learning course</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="shell contact-inner">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <a class="contact-email" href="mailto:trunghieu16122001@gmail.com">trunghieu16122001@gmail.com</a>
+      </div>
+      <div class="actions">
+        <a class="button button-footer" href="https://github.com/reallyyy">GitHub</a>
+        <a class="button button-footer" href="/cv.pdf">Open bilingual CV (PDF)</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
